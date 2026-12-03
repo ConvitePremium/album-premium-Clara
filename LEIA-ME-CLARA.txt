@@ -1,0 +1,6 @@
+Álbum Clara — 1 aninho
+ID Supabase: clara-1aninho
+Repositório: https://github.com/ConvitePremium/album-premium-Clara/upload
+Álbum: https://convitepremium.github.io/album-premium-Clara/
+Substitua assets/moldura.png pela arte personalizada.
+O convidado pode escolher com ou sem moldura. Fechar o editor descarta a foto atual.
